@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Наталья — Репетитор по английскому</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --blue1:#00c6ff;
+  --blue2:#0072ff;
+  --bg:#eaf8ff;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:var(--bg);
+  color:#0b2c44;
+  overflow-x:hidden;
+  text-align:center;
+}
+
+section{
+  padding:70px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+h2{
+  font-size:2.3rem;
+  margin-bottom:40px;
+}
+
+.btn{
+  display:inline-block;
+  padding:16px 40px;
+  border-radius:60px;
+  background:linear-gradient(145deg,var(--blue1),var(--blue2));
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow:0 20px 40px rgba(0,120,255,.4);
+  transition:.3s;
+}
+.btn:hover{
+  transform:translateY(-5px) scale(1.05);
+}
+
+.hero{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:40px;
+}
+
+.hero h1{
+  font-size:3rem;
+  font-weight:800;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:1.2rem;
+  margin-bottom:25px;
+}
+
+.hero-img img{
+  width:100%;
+  border-radius:30px;
+  box-shadow:0 30px 60px rgba(0,100,255,.35);
+}
+
+.features{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  justify-content:center;
+  margin-top:20px;
+}
+
+.feature{
+  background:white;
+  padding:12px 22px;
+  border-radius:40px;
+  box-shadow:0 10px 25px rgba(0,120,255,.2);
+  font-size:.95rem;
+  font-weight:600;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+.card{
+  padding:35px 25px;
+  border-radius:30px;
+  background:white;
+  box-shadow:0 25px 50px rgba(0,120,255,.25);
+  transition:.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.step{
+  background:white;
+  padding:30px;
+  border-radius:25px;
+  box-shadow:0 15px 35px rgba(0,120,255,.2);
+}
+
+.reviews{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+  justify-items:center;
+}
+
+.review-img{
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 15px 35px rgba(0,120,255,.3);
+  transition:.4s;
+}
+
+.review-img img{
+  width:100%;
+  display:block;
+}
+
+.review-img:hover{
+  transform:scale(1.05);
+}
+
+.cta{
+  padding:100px 20px;
+}
+
+.cta h2{
+  margin-bottom:20px;
+}
+
+@media(max-width:900px){
+  .hero{
+    grid-template-columns:1fr;
+  }
+  .hero h1{
+    font-size:2.2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <div>
+    <h1>Заговорите на английском уверенно уже через 3 месяца 💙</h1>
+    <p>
+      Индивидуальные онлайн-уроки для детей, подростков и взрослых. 
+      Без скучных учебников — с реальным результатом и живым общением.
+    </p>
+
+    <div class="features">
+      <div class="feature">🎯 Индивидуальная программа</div>
+      <div class="feature">🌍 Ученики по всему миру</div>
+      <div class="feature">⭐ 10+ лет опыта</div>
+      <div class="feature">💬 Максимум разговорной практики</div>
+    </div>
+
+    <br><br>
+    <a href="#cta" class="btn">Записаться на пробное занятие</a>
+  </div>
+
+  <div class="hero-img">
+    <img src="https://i.imgur.com/AGmPi27.png" alt="Наталья преподаватель">
+  </div>
+</section>
+
+<section>
+  <h2>Направления занятий</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Разговорный английский</h3>
+      <p>Помогу преодолеть языковой барьер и начать говорить свободно.</p>
+    </div>
+    <div class="card">
+      <h3>Английский для детей</h3>
+      <p>Интерактивные занятия, интерес к языку и прочная база.</p>
+    </div>
+    <div class="card">
+      <h3>Подростки и школа</h3>
+      <p>Подготовка к контрольным, экзаменам и повышение успеваемости.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Как проходят занятия?</h2>
+  <div class="steps">
+    <div class="step">
+      <h3>1️⃣ Диагностика уровня</h3>
+      <p>Определяем уровень и цели обучения.</p>
+    </div>
+    <div class="step">
+      <h3>2️⃣ Индивидуальный план</h3>
+      <p>Составляю программу под ваши задачи и интересы.</p>
+    </div>
+    <div class="step">
+      <h3>3️⃣ Регулярная практика</h3>
+      <p>Много говорим и отслеживаем прогресс.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 style="margin-bottom:40px;">Отзывы 💙</h2>
+  <div class="reviews">
+    <div class="review-img">
+      <img src="https://i.imgur.com/YOVTsph.png" alt="Отзыв 1">
+    </div>
+    <div class="review-img">
+      <img src="https://i.imgur.com/Qz6nClQ.jpeg" alt="Отзыв 2">
+    </div>
+    <div class="review-img">
+      <img src="https://i.imgur.com/vZPgtYj.jpeg" alt="Отзыв 3">
+    </div>
+  </div>
+</section>
+
+<section id="cta" class="cta">
+  <h2>Готовы начать? ✨</h2>
+  <p style="margin-bottom:30px;">
+    Запишитесь на пробное занятие и сделайте первый шаг к свободному английскому.
+  </p>
+  <a href="mailto:english@example.com" class="btn">Записаться сейчас</a>
+</section>
+
+</body>
+</html>
